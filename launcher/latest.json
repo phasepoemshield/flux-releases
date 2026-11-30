@@ -1,15 +1,15 @@
 {
-  "version": "0.1.34",
-  "notes": "Гардероб теперь сразу показывает всё, что на тебе надето в игре, даже до первого запуска. Вещи стоят на своих местах, а Flux Cap больше не показывается старой версией. Карточки крыльев, шапок, питомцев и других вещей стали живыми: сама вещь в 3D, крылья машут, питомцы двигаются.",
-  "pub_date": "2026-11-25T17:36:23Z",
+  "version": "0.1.35",
+  "notes": "Оптимизация вкладки косметики и единые анимированные Blender-превью для всех 173 предметов",
+  "pub_date": "2026-11-30T09:11:09Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdDhIeTJ5RFhobE1EbDBhYllHUlFKNkVPelExMVJOTDhabVhVM2NRaXJqOUZheVdsQzJITG5nQURPRlNaeGpYcGlnQ0NUNTB6MTdGZ3BFeDlUL0p1cWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjI4MDMwCWZpbGU6Rmx1eCBMYXVuY2hlci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjM0ClZBbnVPRk5ScVJWMm5BWjlDR1RadHNyYTR3T3hKMGhVV3g5YUtxQlZCWVVvVHVDUVFILzROc0VVTENmM0txOFJqS3Bvc005ZlhnLyt6cGl0TDZMR0R3PT0K",
-      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.34/FluxLauncher-0.1.34-macos-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdDMxbzJ0R1Rhd2NXQWhMZjFTS2hvNkpSREpLWXd4ODVpSCtpZ3hGMjhDVU1ISzJMeUhTbWM2TUhOaS9tSFBoelVCZmVYWGZlbVZXS3RhZEFheVVEbGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI5NjgyCWZpbGU6Rmx1eCBMYXVuY2hlci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjM1CktJZXpXY1BERDh1bDNxV1NwZlBpYmR1eGVDZHZlMXRRTlViWWtWQzRYRzI2R012dkxIdnE1NTRQeXFCRC9HdHY5TmRqUUlQTFVmeDlGVDUwM1I2VkJBPT0K",
+      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.35/FluxLauncher-0.1.35-macos-arm64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdDIrMURuSlNhcUc5QnhwdkQ5U2F1QUF5OFBia2NRNGZUOFQ1dlVSK2dNaDgwUGY0N3RhdUZscVYrTFQ2QWtlYzhZV2pPOE1udG5KaEhnenRySTh5TkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjI4MTY2CWZpbGU6Rmx1eCBMYXVuY2hlcl8wLjEuMzRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zNApKZnBIa0tMSnB3WGdYSUpGY2ovVUZReHBiTnUvVmNDWHQwbU1FeGJtcVF3YmNPSVJGczB6NFloR2JPb1Z4RzdKSnV2Nk9kaURMQ0FpN1NXSkR3SjNCQT09Cg==",
-      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.34/FluxLauncher-0.1.34-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdDYxcmhvdW5EWm95UFFaWnViK2RRRDBUWEZCM1Z2T2VZaXo0cGwwSWtRZUtmeXowUXNsdmh3RkNhcmtkbnVPbnl3dm9YVThjWmFQR0dHcmJ1NFY0OFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI5ODYzCWZpbGU6Rmx1eCBMYXVuY2hlcl8wLjEuMzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zNQpHWnZ3Y1pOMVZ1ZXQyTk02Y0tOays5S1BrTzFQeGIwQ0lCYWc4YVJrZUxVblY1QzZuVURpWWJtSURnOWliK3FKY21hMHRuc3VXakdHaGczMWc5MnpDQT09Cg==",
+      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.35/FluxLauncher-0.1.35-windows-x64-setup.exe"
     }
   }
 }
