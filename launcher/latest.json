@@ -1,15 +1,15 @@
 {
-  "version": "0.1.38",
-  "notes": "Новогодняя шапка на логотипе F теперь как в игре и на баннере: тот же наклон, помпон качается.",
-  "pub_date": "2026-12-03T12:29:49Z",
+  "version": "0.1.39",
+  "notes": "Логотип F в новогодней шапке теперь объёмный, как в игре.",
+  "pub_date": "2026-12-03T14:57:37Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdHlmbzRRRE02R01NcVlRamxQZStSQUxpRERKdWx2VlJzcndCbHdkVGU2eUZSQzRzcWFlMks2UWphT0pPVlBHSk9WMHZPUmU3UWpMSjAwK281eHlnNndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzAwNzU4CWZpbGU6Rmx1eCBMYXVuY2hlci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjM4ClVVamRuL2ZKV2ZnWjU4R0U2ek45OEtPR1YzaCtPMWNRTThUMi9iZDAxL1BqVGNrUi92M0tINzZNbldUcXIzRTlsN01zWGRMTWMyL1pkNmtMTzBBdUF3PT0K",
-      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.38/FluxLauncher-0.1.38-macos-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdHp4SVZDKzVEN25PKzFTNDZnRTFGYlBwNDQ2ekRVUDhGNnJQaEZmTFNnVWt0T2lmVjR3YTFYNWFoaE9HZHdjamdXbFE5YS85TStXNjh6KzlKbEwyUVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA5NjM5CWZpbGU6Rmx1eCBMYXVuY2hlci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjM5ClNRM2ZhMWVrdDVFcmdCSG5mRWR0MFBJNXdCaS9IUEJLUGNWMG9aMWwzYUpjclR2RWIyY0tYc09uUDA0UTlQb2kvbUFWc2prT3VrZ241bDBSUG1lSERnPT0K",
+      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.39/FluxLauncher-0.1.39-macos-arm64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdDNSSTNWTVVkU1VDeE9nZkpoSTN4SkJ2WkZKTjdlVE00MDdRbVRNM2pyd0ordFVzRURlNlJWUnh0WDhSdFE0eE5Zd3FhVlNzN1VqNVhoWmtucnc3QXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzAwOTc0CWZpbGU6Rmx1eCBMYXVuY2hlcl8wLjEuMzhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zOAo2NWNLaGN6eU5CdjBzSElIWWxsN0JsSFhUbkE2NGx1NWlhNFM1R0ZTajVCUTFJU2t2TWM2WmVKaGxTTFM2a1JLclk1R0FQL1hDK3VtaW4yaFdzS1ZDQT09Cg==",
-      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.38/FluxLauncher-0.1.38-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdHhMZEhTUFo0VUNJMFovWDYwcWxxemgzYUlicjB4L1NIOC8yQlVrYklkT05jMm4xeEFpTnFCMzI4WFlzUFhYV25DVFc5MllYZWlyOVhaQ0xLbHk2SVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA5ODQxCWZpbGU6Rmx1eCBMYXVuY2hlcl8wLjEuMzlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zOQpWZGxVTW1uTlF6WmpZZnZsdEI0MjdEd1JFMkpjU1hXenlKc2RlSDY0QVFadWkzQ2hMb1ZWUHNHdXU3bWdhUGlPSmJvRzBxOUsxZU50aHZYWkpnSEVCZz09Cg==",
+      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.39/FluxLauncher-0.1.39-windows-x64-setup.exe"
     }
   }
 }
