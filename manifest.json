@@ -31,30 +31,30 @@
       "note": "",
       "recommended": false,
       "jar": {
-        "url": "https://github.com/phasepoemshield/flux-releases/releases/download/beta-2026-12-13-6557fc1e/fluxvisuals-beta.jar",
-        "sha256": "d9bface401e207ee1d5d1c94ca3c91f6ee99865725a96f10a717c5c6a383860c",
-        "size": 84901667,
+        "url": "https://github.com/phasepoemshield/flux-releases/releases/download/beta-2026-12-13-1c4589b8/fluxvisuals-beta.jar",
+        "sha256": "beffa21a32758925e784c46c042cd26a3c36a29d2cb8f63b8c8f48dd75454cb9",
+        "size": 85863765,
         "patches": [
+          {
+            "from": "d9bface401e207ee1d5d1c94ca3c91f6ee99865725a96f10a717c5c6a383860c",
+            "fromUrl": "https://github.com/phasepoemshield/flux-releases/releases/download/beta-2026-12-13-6557fc1e/fluxvisuals-beta.jar",
+            "url": "https://github.com/phasepoemshield/flux-releases/releases/download/beta-2026-12-13-1c4589b8/fluxvisuals-beta-from-d9bface4.zst",
+            "sha256": "f5dbf79c6ff5080e1aff9eabba65580a29c835b999d477b90302ea6a3059050a",
+            "size": 1960799
+          },
           {
             "from": "78167723e734193c2bda2527bdaf7d09ccc7bf2355a9e409552a3f6152560920",
             "fromUrl": "https://github.com/phasepoemshield/flux-releases/releases/download/beta-2026-12-13-c407f746/fluxvisuals-beta.jar",
-            "url": "https://github.com/phasepoemshield/flux-releases/releases/download/beta-2026-12-13-6557fc1e/fluxvisuals-beta-from-78167723.zst",
-            "sha256": "2c18d8c52022144ab8e0ec4b656c74206e72c1ae723c2552a17265b74d762bf0",
-            "size": 918685
+            "url": "https://github.com/phasepoemshield/flux-releases/releases/download/beta-2026-12-13-1c4589b8/fluxvisuals-beta-from-78167723.zst",
+            "sha256": "1682d10f2b1f5849053e3fdd7065fff44740733d4cd3827e0afb07ccd28d2bbc",
+            "size": 2062229
           },
           {
             "from": "6c37e2cb240d0263d26ab66afa7b4a5d407390641f0407e369868a339568293d",
             "fromUrl": "https://github.com/phasepoemshield/flux-releases/releases/download/beta-2026-12-13-7530b882/fluxvisuals-beta.jar",
-            "url": "https://github.com/phasepoemshield/flux-releases/releases/download/beta-2026-12-13-6557fc1e/fluxvisuals-beta-from-6c37e2cb.zst",
-            "sha256": "d345dcebb450179a7a6ac8c582b14c67a76b4511ce436506bef807e818480822",
-            "size": 1971805
-          },
-          {
-            "from": "3790c0359d36d48a801fff2fb1aabee532ac3b5b86e763813834d936fab30414",
-            "fromUrl": "https://github.com/phasepoemshield/flux-releases/releases/download/beta-2026-12-13-5a6973b2/fluxvisuals-beta.jar",
-            "url": "https://github.com/phasepoemshield/flux-releases/releases/download/beta-2026-12-13-6557fc1e/fluxvisuals-beta-from-3790c035.zst",
-            "sha256": "a3362d4746a52cf70f201503d6077e1ef949ad3cb74a89e0b0ef52ffa0cca60a",
-            "size": 3771027
+            "url": "https://github.com/phasepoemshield/flux-releases/releases/download/beta-2026-12-13-1c4589b8/fluxvisuals-beta-from-6c37e2cb.zst",
+            "sha256": "884d69a97139b1e5428ab769a13cd19daa9eec383048708af2758fa675298952",
+            "size": 2939323
           }
         ]
       }
