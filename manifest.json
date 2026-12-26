@@ -31,9 +31,9 @@
       "note": "",
       "recommended": false,
       "jar": {
-        "url": "https://github.com/phasepoemshield/flux-releases/releases/download/beta-2026-12-26-0a72384d/fluxvisuals-beta.jar",
-        "sha256": "b32394478002be2a5771b33f2cfa42f12f9d8ca7cd43476da2adb6be417957a6",
-        "size": 100581382
+        "url": "https://github.com/phasepoemshield/flux-releases/releases/download/beta-2026-12-26-df46aff9/fluxvisuals-beta.jar",
+        "sha256": "e845c57fd5028700fca76f906e8a36808b7999b3a955e03dda4e77af28050755",
+        "size": 100597232
       }
     }
   ]
