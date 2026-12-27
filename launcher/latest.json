@@ -1,15 +1,15 @@
 {
-  "version": "0.1.50",
-  "notes": "Ресурспаки перетаскиваются быстро, ширина не прыгает при смене версии, с экрана загрузки убран старый фейерверк, у мода новая иконка.",
-  "pub_date": "2026-12-22T23:18:03Z",
+  "version": "0.1.51",
+  "notes": "Лаунчер сам скачивает обновления FluxVisuals в фоне.\nПеред запуском он проверяет, что сборка свежая.\nЕсли проверка не удалась, можно повторить её или запустить установленную сборку.",
+  "pub_date": "2026-12-27T12:42:27Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdDFTRXRLVXFTN0pacnB5SlRUMFpEOThXNE5mZkxPWS9DUmYzdTZRdDZKRjUxc0JIS2MzMGVSMGQyTXVZR3gyK3F4akJWNGU4REdyOTNIQllNVDAvWmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTgxMjMxCWZpbGU6Rmx1eCBMYXVuY2hlci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjUwCmpGQ0pCK1hBcDZsd2VwUlI0bmdMWklZWkk3MzZQTDBWdmdybTkzWk5NZkM4MUhkV1pSNXNhcXlTZFlzTmFHOWRmckIybjVQVDZtRkp5b2pFYnU2L0R3PT0K",
-      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.50/FluxLauncher-0.1.50-macos-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdDZNcDZSYjRUTm4xUVFyanBtcG5mVWkwV2IwZzFBejJWb0lROEFUNzlXcnEreG8rME1heWtpa0hhaTlrdm1wNjdYZU16QXp4SGJteTZNWEF2djBKblE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzc0MTgyCWZpbGU6Rmx1eCBMYXVuY2hlci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjUxCmNiOHBDbTExcExXL1N5VGcxN3pLaWxtNnhOWFlaYUJSbTFwaWpxTEU5aTNncHZMN1NzYjFva1VmZUl0Nk8vb0pBeEpob2tJTEF6WWtkMEdFQlRPZURnPT0K",
+      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.51/FluxLauncher-0.1.51-macos-arm64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdDhaM0p6RlF4WENmd0tmWVhpYjNuclZLcTZYOHdmUExCN3FaOUZtOTk3aWpzbURoaFlYa1ZNTS94SnFBK1c5YU9XNnFDYkZmWThRZTgwL0gwQTZzWlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTgxNDY3CWZpbGU6Rmx1eCBMYXVuY2hlcl8wLjEuNTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS41MApiNFBmTzh2VVhJYlgyNVYweGdhaXVqVWozMmQ5QWNUUWw5RTlSbk43Ky83b0E5WlowVjFzdDB3eUdrL0xXVDlKWTlXRjQrdXY1VWlOdkxKQUZYUXFBdz09Cg==",
-      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.50/FluxLauncher-0.1.50-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdDNjaTM4d0RwSHh6d2lldDYyY2NZV2w2bVlyYXQyaUpIOHhacU9lVVI5c2tIN3V2NmtSd2Z4WmVwUExmSTViaVMyamV1L0V1S1pObXdwVm4zL253dUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzc1MzMyCWZpbGU6Rmx1eCBMYXVuY2hlcl8wLjEuNTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS41MQpNMUxRTnhQTk9FbG1UUUdUUGVtaXZ3N1oyVS9PWG44aWpZbUFMMlVmOGJkRTVDaXdCMlE0VkdQVnZORjhzbGhEYU5haGgyT3l6bnJkSDFFeWo2T0xDUT09Cg==",
+      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.51/FluxLauncher-0.1.51-windows-x64-setup.exe"
     }
   }
 }
