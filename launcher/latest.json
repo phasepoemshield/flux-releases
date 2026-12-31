@@ -1,17 +1,15 @@
 {
-  "version": "0.1.55",
-  "notes": "HWID в настройках. Доступ к Beta по HWID.",
-  "pub_date": "2026-12-31T04:18:35Z",
+  "version": "0.1.56",
+  "notes": "При первом запуске 3.1 настройки переносятся автоматически.\nЕсли вы уже играли в 3.1, настройки можно вернуть при открытии лаунчера.\nПри удалении версии настройки и миры сохраняются в папке Backups.",
+  "pub_date": "2026-12-31T13:26:47Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdDJMcVNTMkMvdUQrY1NxQ2xQRTJza0VVNFhTamx6dnJGTStKUHNCU1dRWE9IRU9jTEFrUmRMKzhOdlV3L0RsQWdsTjQrTUhoWXRuQXgwL2kyaU8rZEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njg3NzU1CWZpbGU6Rmx1eCBMYXVuY2hlci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjU1CmYxbU9nUWt5SXdSL25TQ3ZUaDhqRVhiMmJvRVpTNjNtSWgxZjVJTFhPV0xMTW5vNFpxT3BvZnVVandiZ2lTU2NpdG1qd1h6OWs5V3VMcmpMMm1qR0RRPT0K",
-      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.55/FluxLauncher-0.1.55-macos-arm64.app.tar.gz",
-      "size": 29372654
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdDJZWkYvam5NWC9jRnAzMUQzUG9vWDllbjE2azJsaFlWdGVLdS8zeFRzU0ttMEljRm10cjZVMVFyZnVzMUNqSzdqS3lMNWRCVTZPVUVmTkRJOWpWNHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzIxMzU3CWZpbGU6Rmx1eCBMYXVuY2hlci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjU2Ck80Y3M3WlZnQ0ZaN0oyY29STTlodlRJemhsZUM3MHFLaStOR3JBc2NYelkyZTFPck9Ta09qRmxsTVB4UmlBOW5SbXpMR2VJbE1VSm1Vclo4S1d4YkF3PT0K",
+      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.56/FluxLauncher-0.1.56-macos-arm64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdDlGd3A5VXZPSGRQUlFUZTM4cXJ6Mngwb0g1V01IQkxrTVZrcW9BOUNNRCtwWXl4c2RqMEExRkNlQkhRcWp1MDRoUWdGSjJ3ZXNOcndUcUY1bWo3YndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjkwNjk4CWZpbGU6Rmx1eCBMYXVuY2hlcl8wLjEuNTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS41NQpnbWhyZHNOTEU5WDdQN0VoSlJqd0lVNzArckpmQmNDQ05mdmFxMFVzeHY0SDB6YnNXcWpuL0cwdWs4eERGQXFwdWlCbk9LWk8vQ1ZKQk4rWGloOEdDQT09Cg==",
-      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.55/FluxLauncher-0.1.55-windows-x64-setup.exe",
-      "size": 27095441
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdDd4SjZVMFFTT0d0aE1PalVvdzYwTUVNMURoWEc3dUtja0FWKzJFaXFtYTBqM21PanBUTUp0U2hhZ1NWT1hiOW53U1cxWVpiOXdGRnRtdGFLdVcrdGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzIzNTg4CWZpbGU6Rmx1eCBMYXVuY2hlcl8wLjEuNTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS41NgpycEgwVStDR3RKY21tQ2JFMUxiSzJhQ1hBYjNoL0YyWGpWcUVlNFVxVkxlY2VUclI1cTRaSEhhNzNNczA0ZGxqQ2ZkUzRpU0JZZll5eEI5S3Q4cDhCUT09Cg==",
+      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.56/FluxLauncher-0.1.56-windows-x64-setup.exe"
     }
   }
 }
