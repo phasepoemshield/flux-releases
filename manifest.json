@@ -26,14 +26,23 @@
       "minecraft": "1.21.11",
       "loader": "0.19.3",
       "fabricApi": "0.141.6+1.21.11",
-      "scene": "canyon",
+      "scene": "polar",
       "note": "",
       "recommended": true,
-      "fluxVersion": "3.1.0",
+      "fluxVersion": "3.1.1",
       "jar": {
-        "url": "https://github.com/phasepoemshield/flux-releases/releases/download/v3.1.0/fluxvisuals-3.1.0-4c059f9f2f56.jar",
-        "sha256": "4c059f9f2f567323f5b78f5ce37d5f02e09b419b34d66319c26fa66f6b5e87a5",
-        "size": 103967644
+        "url": "https://github.com/phasepoemshield/flux-releases/releases/download/v3.1.1/fluxvisuals-3.1.1-7f5e90caeb87.jar",
+        "sha256": "7f5e90caeb87642acd71aab0b3674883c09642cda1e9feed3257dba3b0c3d8bb",
+        "size": 103967895,
+        "patches": [
+          {
+            "from": "4c059f9f2f567323f5b78f5ce37d5f02e09b419b34d66319c26fa66f6b5e87a5",
+            "fromUrl": "https://github.com/phasepoemshield/flux-releases/releases/download/v3.1.0/fluxvisuals-3.1.0-4c059f9f2f56.jar",
+            "url": "https://github.com/phasepoemshield/flux-releases/releases/download/v3.1.1/fluxvisuals-3.1.1-7f5e90caeb87-from-4c059f9f.zst",
+            "size": 147642,
+            "sha256": "18aab8e4faf8d802caea9d6c77683e46820e4eb0cc8e3dca759d1f6bee9d6b8c"
+          }
+        ]
       }
     }
   ]
