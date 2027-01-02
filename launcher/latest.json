@@ -1,15 +1,15 @@
 {
-  "version": "0.1.63",
-  "notes": "Safe Mode: leftover profiles with worlds or settings are kept; Vanilla boot no longer rereads the whole game log.",
-  "pub_date": "2027-01-02T19:29:06Z",
+  "version": "0.1.64",
+  "notes": "Safe Mode keeps the current session on online-mode or proxy failure, and switches only after Vanilla is in Play.",
+  "pub_date": "2027-01-02T20:12:08Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdCtzNTJTMG5qZ3ZQVWlHSnlkazU1L2UyMGg4R08wdGxSL0tKcXBSNkFaSzROUTNFZjBteFVCZ0hBVERqZ2JzR2I0YWczM1dMUit3MjdOS2VVckxqSFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTE3ODkwCWZpbGU6Rmx1eCBMYXVuY2hlci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjYzClJTdHZFVXd0T1Vpd1ZucC9TNE9HTkpLZkxFQ3o2aWhYYStSbGtabHA1WUN3WEZSdmZKUUcvSGFVMUpmeE9xN2lReFNpMlhDU2VQNXZqbjV2MXVVK0NRPT0K",
-      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.63/FluxLauncher-0.1.63-macos-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdHlhazVtWlJxZFVtTkF1VzNYa0E1N1NCRGVJTGFaM1NDL1EvN0JMZWh0S3Uvb0trR0tjbm5SVUlCMmI2eW9yTTlJbVRuWmlaQ2srM0NxM2F2MDNvc3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTIwNTA0CWZpbGU6Rmx1eCBMYXVuY2hlci5hcHAudGFyLmd6CXZlcnNpb246MC4xLjY0CnNRRi8wK0I2V0dnRnA5NnpSYnZ6eWNiVnBsY2N4WGx2ajNlYlVUMHMrME9kdSs1K0ZuTUttMWtrbXEvSzlCWkR1b0ppNlQ4Umx0S3dmOHg3NmJaUURnPT0K",
+      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.64/FluxLauncher-0.1.64-macos-arm64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdDBjOFVJdjNtdHBJY25Ma1hxNW55cDNUVnhGcEF6QlQxVkRMdDlJeTYxK1hZeVZFRGIybGx3SmwwNHFxek1wOWJhSnFnajBKNzc3Nk9mYmR0MDc2SGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTE4MTMwCWZpbGU6Rmx1eCBMYXVuY2hlcl8wLjEuNjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42Mwpwb2ZqRy9lV2NlQ2hkVjl0OHhxWnEyQnYzZFJyVHVBODBYdzVPcmUzTjV6ZVpvWjd5ZEN6dDk4SlI2a2RIWGorbVl2U2daQktDV08rZmM0UXlFNzZEUT09Cg==",
-      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.63/FluxLauncher-0.1.63-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZTlONkVYZ0RqdHc0Q1UyV2dmelpnbWlVVGJwL05YQnVUVHU5eXpoZGRHZkZZMVN6UEdYY3UxQlgyQWdVRG9hc1BPWDZla3hQcGRiZ3Q2Z2ZFTHVBNWRJa2dkV3FucUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTIwNzIyCWZpbGU6Rmx1eCBMYXVuY2hlcl8wLjEuNjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42NApZVHZqV2dDWE1sRnVVOXVVSlFENUVkUUlSelNVdWozaVYxMnRsR3BLVWROYVRicDlNNG9idjQrWWt0dlc2elZNamJxeGpMWjlZd1haZEkrSnhqd3hEUT09Cg==",
+      "url": "https://github.com/phasepoemshield/flux-releases/releases/download/launcher-v0.1.64/FluxLauncher-0.1.64-windows-x64-setup.exe"
     }
   }
 }
